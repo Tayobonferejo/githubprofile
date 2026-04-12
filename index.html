@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Fetcher | Search Any User</title>
+    <link rel="stylesheet" href="/index.css">
+    <script src="/index.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🐙 GitHub Profile Fetcher</h1>
+            <p>Enter any GitHub username to view their profile and repositories</p>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="usernameInput" placeholder="Enter GitHub username (e.g., octocat, google, facebook)" spellcheck="false">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Fetching profile data...</p>
+        </div>
+
+        <div class="error" id="error"></div>
+
+        <div class="profile-card" id="profileCard">
+            <div class="profile-header">
+                <img class="avatar" id="avatar" alt="Avatar">
+                <div class="profile-info">
+                    <h2 id="name"></h2>
+                    <div class="username" id="username"></div>
+                    <div class="bio" id="bio"></div>
+                    <div class="stats">
+                        <div class="stat">
+                            <div class="number" id="repos">0</div>
+                            <div class="label">Repositories</div>
+                        </div>
+                        <div class="stat">
+                            <div class="number" id="followers">0</div>
+                            <div class="label">Followers</div>
+                        </div>
+                        <div class="stat">
+                            <div class="number" id="following">0</div>
+                            <div class="label">Following</div>
+                        </div>
+                        <div class="stat">
+                            <div class="number" id="gists">0</div>
+                            <div class="label">Gists</div>
+                        </div>
+                    </div>
+                    <div class="links" id="links"></div>
+                </div>
+            </div>
+            <div class="repos-section">
+                <h3>📁 Top Repositories</h3>
+                <div class="repos-grid" id="reposList"></div>
+                <div class="view-more" id="viewMore"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
